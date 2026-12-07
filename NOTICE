@@ -1,0 +1,18 @@
+AudioAI Denoiser re-implements, in Python/PyTorch, algorithms described and published in RNNoise:
+
+  RNNoise - https://github.com/xiph/rnnoise
+  Copyright (c) Jean-Marc Valin, Xiph.Org Foundation, Mozilla and contributors.
+  Licensed under the BSD 3-Clause License (see COPYING in that repository).
+
+  J.-M. Valin, "A Hybrid DSP/Deep Learning Approach to Real-Time Full-Band Speech Enhancement",
+  IEEE MMSP 2018.
+
+Derived elements include the band-gain method, the network structure, the training loss, the
+feature definitions (band energies, cepstrum, pitch correlation), the pitch filter and gain
+smoothing, and the training-data augmentation recipe. The pitch estimator, 16 kHz adaptation,
+data pipeline, evaluation, audio engine and GUI are original work. No RNNoise weights are used.
+
+Training datasets keep their own licenses: LibriSpeech (CC BY 4.0), CMU Arctic (BSD-style),
+LJSpeech (public domain), DNS Challenge (mostly CC BY 4.0), FSD50K and ESC-50 (various Creative
+Commons licenses, some non-commercial). Models trained with the non-commercial clips are for
+non-commercial use only.

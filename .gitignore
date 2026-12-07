@@ -1,0 +1,15 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pth
+*.bak
+data/
+wagi_backup/
+weights_*/
+*.wav
+*.flac
+*.exe
+build/
+dist/
+*.spec

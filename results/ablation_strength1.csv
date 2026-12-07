@@ -1,0 +1,37 @@
+scenariusz,tor,SI-SDR,STOI,mowa,hał.mowa,hał.pauza,RTF
+mowa+klawiatura,bez przetwarzania,12.6930,0.9354,0.3209,-0.0765,0.0000,0.0000
+mowa+klawiatura,oracle,19.9067,0.9892,-0.9327,-10.0014,-43.1957,0.0299
+mowa+klawiatura,RNNoise xiph (48 kHz),14.3688,0.9681,-1.9992,-9.1083,-39.9361,0.0420
+mowa+klawiatura,pełny system,16.8926,0.9714,-1.6646,-10.0856,-40.8772,0.0893
+mowa+klawiatura,bez filtra tonu,19.1381,0.9725,-1.6072,-10.0202,-40.7137,0.0870
+mowa+klawiatura,"bez opadania 0,6",16.9135,0.9717,-1.6893,-10.1581,-51.8567,0.0889
+mowa+klawiatura,bez kompensacji skoku,16.4775,0.9655,-1.6272,-8.9451,-33.8893,0.0894
+mowa+klawiatura,bez wzmocnienia pauz (VAD),16.9004,0.9716,-1.6542,-10.0636,-37.4523,0.0899
+mowa+klawiatura,sama sieć,19.2046,0.9729,-1.6219,-10.0714,-46.2330,0.0862
+mowa+tło,bez przetwarzania,8.7960,0.9057,0.5028,-0.1394,0.0000,0.0000
+mowa+tło,oracle,15.1372,0.9784,-0.6427,-7.3147,-42.2050,0.0299
+mowa+tło,RNNoise xiph (48 kHz),11.9188,0.9383,-1.1266,-5.2730,-32.9942,0.0420
+mowa+tło,pełny system,13.4354,0.9459,-1.0833,-6.4566,-34.5460,0.0893
+mowa+tło,bez filtra tonu,14.0616,0.9447,-1.0300,-6.3785,-34.3475,0.0870
+mowa+tło,"bez opadania 0,6",13.4661,0.9471,-1.0962,-6.5185,-40.6512,0.0889
+mowa+tło,bez kompensacji skoku,13.4305,0.9456,-1.0728,-6.3788,-33.4376,0.0894
+mowa+tło,bez wzmocnienia pauz (VAD),13.4292,0.9462,-1.0783,-6.4473,-31.4022,0.0899
+mowa+tło,sama sieć,14.0918,0.9462,-1.0381,-6.4348,-36.7324,0.0862
+mowa+tło+klawiatura,bez przetwarzania,2.2473,0.8235,0.1911,-0.0669,0.0000,0.0000
+mowa+tło+klawiatura,oracle,12.8842,0.9689,-1.1563,-10.2586,-45.0041,0.0299
+mowa+tło+klawiatura,RNNoise xiph (48 kHz),10.2809,0.9098,-2.4035,-9.9495,-33.0986,0.0420
+mowa+tło+klawiatura,pełny system,11.5169,0.9194,-2.1468,-10.5115,-33.1407,0.0893
+mowa+tło+klawiatura,bez filtra tonu,11.8811,0.9178,-2.0818,-10.4064,-32.8985,0.0870
+mowa+tło+klawiatura,"bez opadania 0,6",11.5658,0.9207,-2.1632,-10.5845,-36.7497,0.0889
+mowa+tło+klawiatura,bez kompensacji skoku,10.8656,0.9068,-2.0862,-9.1834,-33.0944,0.0894
+mowa+tło+klawiatura,bez wzmocnienia pauz (VAD),11.5080,0.9209,-2.1309,-10.4870,-29.8820,0.0899
+mowa+tło+klawiatura,sama sieć,11.9306,0.9206,-2.0828,-10.4565,-32.3648,0.0862
+sam hałas,bez przetwarzania,nan,nan,nan,nan,0.0000,0.0000
+sam hałas,oracle,nan,nan,nan,nan,-64.5571,0.0299
+sam hałas,RNNoise xiph (48 kHz),nan,nan,nan,nan,-26.8659,0.0420
+sam hałas,pełny system,nan,nan,nan,nan,-39.6580,0.0893
+sam hałas,bez filtra tonu,nan,nan,nan,nan,-39.6364,0.0870
+sam hałas,"bez opadania 0,6",nan,nan,nan,nan,-40.9157,0.0889
+sam hałas,bez kompensacji skoku,nan,nan,nan,nan,-38.5421,0.0894
+sam hałas,bez wzmocnienia pauz (VAD),nan,nan,nan,nan,-35.0014,0.0899
+sam hałas,sama sieć,nan,nan,nan,nan,-35.8462,0.0862

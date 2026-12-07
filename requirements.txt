@@ -1,0 +1,13 @@
+torch            # CUDA build for training: see install_cuda_pytorch.bat
+torchaudio
+numpy
+scipy
+soundfile
+soxr
+sounddevice      # live audio (app, recording own samples)
+customtkinter    # GUI
+tqdm
+pystoi           # STOI metric in benchmark.py / ablation.py
+# optional:
+# pesq           # PESQ metric (needs a C++ compiler on Windows)
+# pyrnnoise      # original xiph RNNoise, only for the comparison in ablation.py
